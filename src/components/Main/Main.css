@@ -1,0 +1,72 @@
+.order_box {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 25px;
+}
+
+.rent_card {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    color: #f8fafc;
+}
+
+.rent_model,
+.rent_card {
+    border: 1px solid #334155;
+    border-radius: 8px;
+    min-height: 300px;
+    padding: 20px;
+    background-color: #1e293b;
+}
+.rent_input{
+    display: flex;
+    flex-direction: row;
+    gap: 5px;
+}
+
+
+.rent_card-btn {
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.total_block {
+    color: #38bdf8;
+    font-weight: bold;
+    font-size: 20px;
+}
+
+label {
+    margin-right: 20px;
+}
+
+.rentBtn {
+    width: 28px;
+    height: 28px;
+    border: 1px solid rgb(30, 68, 101);
+    border-radius: 6px;
+    background-color: rgb(251, 251, 251);
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.hidden_alert {
+    background-color: #c8f9d6;
+    color: #137333;
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-weight: 800;
+    margin-top: 20px;
+
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}

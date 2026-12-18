@@ -7,9 +7,14 @@ import RentPanel from "./RentPanel/RentPanel";
 function Main (){
   return (
    <>
+     <div className= "container">
+       <div className= "order_box">
+         <RentPanel />
+         <Gallery />
+       </div>
+     </div>
 
-     <RentPanel />
-     <Gallery />
+
 
 
    </>
