@@ -1,0 +1,28 @@
+.header {
+    height: 60px;
+    background-color: #1e293b;
+    margin-bottom: 25px;
+}
+.header .container {
+    height: 100%;
+}
+.header_content {
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: #f8fafc;
+}
+
+.logo {
+    font-size: 35px;
+    font-weight: 800;
+    color: #38bdf8;
+}
+.header_list {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    list-style: none;
+}
